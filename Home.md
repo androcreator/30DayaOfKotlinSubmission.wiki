@@ -14,6 +14,10 @@ Below are the three kotlin concept I have used:
 
 # ViewModel scope
 
+# Data class
+
+# Named Parameters
+
 
 
 
